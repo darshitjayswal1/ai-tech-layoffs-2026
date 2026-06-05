@@ -1,0 +1,55 @@
+{
+  "name": "AI Layoffs 2026 Theme",
+  "dataColors": [
+    "#E5534B",
+    "#5B8DEF",
+    "#F2A93B",
+    "#8C7BD8",
+    "#36B37E",
+    "#5B6B7B",
+    "#D98C5F",
+    "#9FB0C0"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B2735",
+  "foregroundNeutralSecondary": "#5B6B7B",
+  "foregroundNeutralTertiary": "#9FB0C0",
+  "tableAccent": "#E5534B",
+  "good": "#36B37E",
+  "neutral": "#F2A93B",
+  "bad": "#E5534B",
+  "maximum": "#E5534B",
+  "center": "#F2A93B",
+  "minimum": "#36B37E",
+  "null": "#EEF1F4",
+  "hyperlink": "#5B8DEF",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          { "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }
+        ],
+        "border": [
+          { "show": true, "color": { "solid": { "color": "#E3E8EE" } }, "radius": 8 }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1B2735" } },
+            "background": { "solid": { "color": "#FFFFFF" } },
+            "alignment": "left",
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "visualHeader": [ { "show": false } ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [ { "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 } ],
+        "outspace": [ { "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 } ]
+      }
+    }
+  }
+}
